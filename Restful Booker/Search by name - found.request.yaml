@@ -1,0 +1,6 @@
+$kind: http-request
+url: https://restful-booker.herokuapp.com/booking?firstname=Sally
+method: GET
+queryParams:
+  firstname: Sally
+order: 4018608719684142

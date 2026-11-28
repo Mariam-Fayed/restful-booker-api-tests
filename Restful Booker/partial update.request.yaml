@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/booking/{{bookingid}}"
+method: PATCH
+headers:
+  cookie: token={{token}}
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+        "firstname": "Youm"
+    }
+order: 4435141344435148

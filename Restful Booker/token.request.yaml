@@ -1,0 +1,22 @@
+$kind: http-request
+url: "{{baseUrl}}/auth"
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "username": "admin",
+        "password": "password123"
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.collectionVariables.set("token", pm.response.json().token);
+      pm.test("Status code is 200", function () {
+          pm.response.to.have.status(200);
+      });
+      pm.test("Token is returned", function () {
+          pm.expect(pm.response.json().token).to.be.a("string");
+      });
+    language: text/javascript
+order: 249092661940344

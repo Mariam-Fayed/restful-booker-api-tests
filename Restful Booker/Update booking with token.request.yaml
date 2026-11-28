@@ -1,0 +1,20 @@
+$kind: http-request
+url: "{{baseUrl}}/booking/{{bookingid}}"
+method: PUT
+headers:
+  Cookie: token={{token}}
+body:
+  type: json
+  content: |-
+    {
+        "firstname": "مريم",
+        "lastname": "Fayed",
+        "totalprice": 200,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-01",
+            "checkout": "2026-12-05"
+        },
+        "additionalneeds": "Dinner"
+    }
+order: 4435141344431148
